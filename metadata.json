@@ -1,0 +1,6 @@
+{
+  "name": "St. Jude's Multi-Speciality Hospital",
+  "description": "Trusted multi-speciality hospital and clinical centre offering specialist consultations, 24/7 emergency care, diagnostics, and online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
