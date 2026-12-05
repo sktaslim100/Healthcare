@@ -51,7 +51,7 @@ export default function Hero() {
               {HOSPITAL_CONFIG.name} · {HOSPITAL_CONFIG.address.city}
             </p>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.75rem] font-bold text-white leading-[1.08] tracking-tight mb-6">
-              Your Health, Our Priority.
+              Your health deserves exceptional care. Experience trusted medical expertise, advanced healthcare solutions
             </h1>
             <p className="text-base sm:text-lg text-slate-100 leading-relaxed mb-8 max-w-xl">
               Coordinated multi-speciality medicine, rapid diagnostics, and 24/7 emergency care delivered with clinical
